@@ -12,6 +12,8 @@ Gosto de desenvolver projetos que resolvam necessidades reais, explorar novas te
 
 ## Linguagens e tecnologias
 
+Tecnologias utilizadas durante minha formação e em projetos acadêmicos e pessoais.
+
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" title="Java" alt="Java" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" title="Python" alt="Python" />
@@ -37,11 +39,9 @@ Gosto de desenvolver projetos que resolvam necessidades reais, explorar novas te
 
 `FATEC` `2026` `Projeto Integrador`
 
-Plataforma de estacionamento em espaços particulares,
-apresentada na Feira de Tecnologia da FATEC.
+Plataforma de estacionamento em espaços particulares, apresentada na Feira de Tecnologia da FATEC.
 
-**Participação:** Scrum Master, organização da equipe
-e acompanhamento do desenvolvimento.
+**Participação:** Scrum Master, organização da equipe e acompanhamento do desenvolvimento.
 
 [Conheça a demonstração →](https://danilo-rc.github.io/BasicParkly/)
 
@@ -49,11 +49,9 @@ e acompanhamento do desenvolvimento.
 
 `ETEC` `2025` `PHP / Laravel`
 
-Vitrine demonstrativa de artigos esportivos com painel
-administrativo, autenticação e geração de relatórios.
+Vitrine demonstrativa de artigos esportivos com painel administrativo, autenticação e geração de relatórios.
 
-**Participação:** desenvolvimento backend, organização
-do repositório, automação e documentação técnica.
+**Participação:** desenvolvimento backend, organização do repositório, automação e documentação técnica.
 
 [Conheça o planejamento do projeto →](https://github.com/FaeddaGabriel/Grupo-DS/issues/1)
 
@@ -61,18 +59,15 @@ do repositório, automação e documentação técnica.
 
 `ETEC` `2025` `Projeto em equipe`
 
-**Participação:** levantamento de requisitos,
-documentação técnica e testes funcionais.
+**Participação:** levantamento de requisitos, documentação técnica e testes funcionais.
 
 ## Open source
 
 ### [and-code](https://github.com/yuga-hashimoto/and-code)
 
-Contribuição aceita para uma interface de consulta dos
-hooks de workspaces do Codex, incluindo validação e testes.
+Contribuição aceita para uma interface de consulta dos hooks de workspaces do Codex, incluindo validação e testes.
 
-[Pull Request #513](https://github.com/yuga-hashimoto/and-code/pull/513)
-· **Merged**
+[Pull Request #513](https://github.com/yuga-hashimoto/and-code/pull/513) · **Merged**
 
 ## Formação
 
