@@ -69,6 +69,11 @@ Contribuição aceita para uma interface de consulta dos hooks de workspaces do 
 
 [Pull Request #513](https://github.com/yuga-hashimoto/and-code/pull/513) · **Merged**
 
+## Estudos e formação prática
+
+- [ETEC — Estudos](https://github.com/Danilo-RC/etec-estudos): exercícios e atividades acadêmicas do curso técnico de Desenvolvimento de Sistemas (2023–2025).
+- [FATEC — Estudos](https://github.com/Danilo-RC/fatec-estudos): exercícios e atividades acadêmicas do curso de Análise e Desenvolvimento de Sistemas (2026–atual).
+
 ## Formação
 
 **FATEC**
